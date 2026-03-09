@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --gw-bg-1: #050509;
+    --gw-bg-2: #0b0b11;
+    --gw-text: #f6f2dc;
+    --gw-gold: #f2cc52;
+    --gw-gold-soft: rgba(242, 204, 82, 0.2);
+    --gw-purple-soft: rgba(168, 85, 247, 0.18);
+}
+
+.gw-body {
+    color: var(--gw-text);
+    background:
+        radial-gradient(1400px 700px at 12% 10%, rgba(168, 85, 247, 0.2), transparent 60%),
+        radial-gradient(900px 500px at 86% 15%, rgba(242, 204, 82, 0.15), transparent 58%),
+        linear-gradient(180deg, var(--gw-bg-1) 0%, var(--gw-bg-2) 100%);
+}
+
+.gw-pattern {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.26;
+    background-image:
+        linear-gradient(135deg, rgba(242, 204, 82, 0.18) 25%, transparent 25%),
+        linear-gradient(225deg, rgba(242, 204, 82, 0.18) 25%, transparent 25%),
+        linear-gradient(45deg, rgba(168, 85, 247, 0.12) 25%, transparent 25%),
+        linear-gradient(315deg, rgba(168, 85, 247, 0.12) 25%, transparent 25%);
+    background-position: 14px 0, 14px 0, 0 0, 0 0;
+    background-size: 28px 28px;
+    background-repeat: repeat;
+    mix-blend-mode: screen;
+}
+
+.gw-panel {
+    border: 1px solid var(--gw-gold-soft);
+    background: rgba(0, 0, 0, 0.4);
+    box-shadow: 0 24px 40px rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(8px);
+}
